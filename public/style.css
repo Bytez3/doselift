@@ -154,6 +154,25 @@ footer .legal { flex-basis: 100%; font-size: 14px; color: #7f948d; margin: 8px 0
 .summary { background: var(--paper); border: 1px solid var(--line); border-left: 6px solid var(--lime); border-radius: 14px; padding: 18px 22px; }
 .summary ul { margin: 0; }
 
+/* iPhone beta guide */
+.summary p { margin: 0 0 8px; }
+.summary p:last-child { margin-bottom: 0; }
+.steps { list-style: none; counter-reset: step; padding: 0; margin: 32px 0 8px; }
+.page .steps li { counter-increment: step; position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; padding: 22px 22px 22px 76px; margin-bottom: 14px; }
+.steps li::before { content: counter(step); position: absolute; left: 20px; top: 20px; width: 40px; height: 40px; border-radius: 12px; background: var(--lime); color: var(--pine); font-family: 'Space Grotesk', system-ui, sans-serif; font-weight: 700; font-size: 22px; display: grid; place-items: center; }
+.page .steps h2 { margin: 6px 0 6px; font-size: 21px; }
+.steps p { margin: 0 0 14px; color: var(--moss); }
+.steps p:last-child { margin-bottom: 0; }
+.steps .btn { font-size: 16px; padding: 13px 20px; }
+.page details summary { font-size: 17px; }
+
+@media (max-width: 600px) {
+  .desk { display: none; }
+  .page h1 { font-size: 36px; }
+  .page .steps li { padding-left: 68px; }
+  .steps li::before { left: 16px; }
+}
+
 @media (max-width: 860px) {
   .top nav { display: none; }
   .hero .wrap { grid-template-columns: 1fr; gap: 8px; padding-top: 40px; }
