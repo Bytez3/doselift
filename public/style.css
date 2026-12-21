@@ -63,6 +63,7 @@ p { margin: 0 0 12px; text-wrap: pretty; }
 .soon { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--sage); }
 .badges { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .badges img { height: 48px; width: auto; }
+.badges .later { opacity: 0.45; }
 
 /* The lifted phone: a stem beside the screen, the screen riding higher, like the symbol */
 .lift { position: relative; justify-self: center; width: min(340px, 100%); padding-left: 52px; }
